@@ -37,7 +37,7 @@ export default function CurrencyConverter() {
       const { data, error } = await getExchangeRate();
       if (error || !data) {
         toast({ variant: 'destructive', title: 'Error', description: error || 'Could not fetch exchange rate.' });
-        setExchangeRate(5.25); // Fallback rate
+        setExchangeRate(5.35); // Fallback rate
         return;
       }
       setExchangeRate(data.rate);
